@@ -1,6 +1,6 @@
 # Self-contained Playwright test image for scheduler-ui.
 
-ARG NODE_IMAGE_TAG=9.9-1795499639
+ARG NODE_IMAGE_TAG=9.9-1795997927
 FROM registry.access.redhat.com/ubi9/nodejs-22:${NODE_IMAGE_TAG}
 
 # Chromium headless-shell runtime dependencies for UBI9
